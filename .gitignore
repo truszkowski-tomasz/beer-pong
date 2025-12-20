@@ -12,4 +12,4 @@ wheels/
 /datasets
 /test
 /valid
-/train*.pt
+/train
